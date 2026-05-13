@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Portfólio | Helvio Fidelis Lopes Pequeno Junior</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+      line-height:1.6;
+    }
+
+    /* MENU */
+
+    header{
+      position:fixed;
+      top:0;
+      width:100%;
+      background:#111827;
+      z-index:1000;
+      box-shadow:0 2px 10px rgba(0,0,0,0.4);
+    }
+
+    nav{
+      max-width:1200px;
+      margin:auto;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:20px;
+    }
+
+    .logo{
+      font-size:1.4rem;
+      font-weight:bold;
+      color:#38bdf8;
+    }
+
+    .menu{
+      display:flex;
+      gap:25px;
+      list-style:none;
+      flex-wrap:wrap;
+    }
+
+    .menu a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .menu a:hover{
+      color:#38bdf8;
+    }
+
+    /* HERO */
+
+    .hero{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:140px 20px 80px;
+      background:linear-gradient(135deg,#0f172a,#1e293b);
+      text-align:center;
+    }
+
+    .hero-text{
+      max-width:850px;
+      margin:auto;
+    }
+
+    .hero-text h1{
+      font-size:3rem;
+      margin-bottom:25px;
+    }
+
+    .hero-text span{
+      color:#38bdf8;
+    }
+
+    .hero-text p{
+      color:#cbd5e1;
+      font-size:1.1rem;
+      margin-bottom:35px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:15px 30px;
+      background:#38bdf8;
+      color:#0f172a;
+      text-decoration:none;
+      border-radius:10px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+    }
+
+    /* SEÇÕES */
+
+    section{
+      padding:90px 20px;
+    }
+
+    .container{
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .title{
+      text-align:center;
+      font-size:2.3rem;
+      margin-bottom:50px;
+      color:#38bdf8;
+    }
+
+    /* CARDS */
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#1e293b;
+      padding:30px;
+      border-radius:20px;
+      transition:0.3s;
+      border:1px solid transparent;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+      border:1px solid #38bdf8;
+    }
+
+    .card h3{
+      margin-bottom:15px;
+      color:#38bdf8;
+    }
+
+    .card p{
+      color:#cbd5e1;
+    }
+
+    /* HABILIDADES */
+
+    .skills{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+    }
+
+    .skill{
+      background:#1e293b;
+      padding:20px;
+      border-radius:15px;
+    }
+
+    .skill h4{
+      margin-bottom:10px;
+    }
+
+    .bar{
+      width:100%;
+      height:10px;
+      background:#334155;
+      border-radius:20px;
+      overflow:hidden;
+    }
+
+    .progress{
+      height:10px;
+      background:#38bdf8;
+    }
+
+    /* CONTATO */
+
+    .contact{
+      text-align:center;
+    }
+
+    .contact p{
+      margin-bottom:15px;
+      color:#cbd5e1;
+    }
+
+    footer{
+      background:#111827;
+      text-align:center;
+      padding:30px;
+      color:#94a3b8;
+    }
+
+    /* RESPONSIVO */
+
+    @media(max-width:768px){
+
+      nav{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      .hero-text h1{
+        font-size:2.2rem;
+      }
+
+      .menu{
+        justify-content:center;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- MENU -->
+
+  <header>
+    <nav>
+
+      <div class="logo">
+        Helvio Junior
+      </div>
+
+      <ul class="menu">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#educacao">Educação</a></li>
+        <li><a href="#tecnologia">Tecnologia</a></li>
+        <li><a href="#experiencias">Experiências</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <!-- HOME -->
+
+  <section class="hero">
+
+    <div class="hero-text">
+
+      <h1>
+        Olá, eu sou
+        <br>
+        <span>Helvio Fidelis Lopes Pequeno Junior</span>
+      </h1>
+
+      <p>
+        Profissional apaixonado por tecnologia, educação e inovação.
+        Possuo experiência em suporte técnico, montagem e manutenção
+        de computadores, programação web e desenvolvimento de projetos
+        educacionais. Tenho facilidade em aprender novas tecnologias,
+        trabalhar em equipe e resolver problemas.
+      </p>
+
+      <a href="#contato" class="btn">
+        Entrar em Contato
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- SOBRE -->
+
+  <section id="sobre">
+
+    <div class="container">
+
+      <h2 class="title">Sobre Mim</h2>
+
+      <div class="cards">
+
+        <div class="card">
+          <h3>Perfil Profissional</h3>
+
+          <p>
+            Profissional dedicado, criativo e focado em resultados,
+            buscando crescimento constante na área de tecnologia e educação.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Objetivo</h3>
+
+          <p>
+            Atuar nas áreas de desenvolvimento web,
+            suporte técnico, infraestrutura e projetos educacionais.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Diferenciais</h3>
+
+          <p>
+            Comunicação, didática, resolução de problemas,
+            facilidade com tecnologia e trabalho em equipe.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- EDUCAÇÃO -->
+
+  <section id="educacao">
+
+    <div class="container">
+
+      <h2 class="title">Conhecimentos Educacionais</h2>
+
+      <div class="cards">
+
+        <div class="card">
+          <h3>Sistemas de Informação</h3>
+
+          <p>
+            Conhecimentos em programação, banco de dados,
+            lógica computacional e desenvolvimento web.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Matemática</h3>
+
+          <p>
+            Ensino, raciocínio lógico,
+            resolução de problemas e educação tecnológica.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Física</h3>
+
+          <p>
+            Desenvolvimento de projetos educacionais
+            e aplicação prática da tecnologia no ensino.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- TECNOLOGIAS -->
+
+  <section id="tecnologia">
+
+    <div class="container">
+
+      <h2 class="title">Tecnologias</h2>
+
+      <div class="cards">
+
+        <div class="card">
+          <h3>HTML & CSS</h3>
+
+          <p>
+            Criação de sites modernos,
+            responsivos e profissionais.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>JavaScript</h3>
+
+          <p>
+            Desenvolvimento de interatividade,
+            menus dinâmicos e aplicações web.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Python</h3>
+
+          <p>
+            Automação, lógica de programação
+            e desenvolvimento de sistemas.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Redes & Suporte</h3>
+
+          <p>
+            Configuração de computadores,
+            manutenção e suporte técnico.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- EXPERIÊNCIAS -->
+
+  <section id="experiencias">
+
+    <div class="container">
+
+      <h2 class="title">Experiências</h2>
+
+      <div class="cards">
+
+        <div class="card">
+          <h3>Suporte Técnico</h3>
+
+          <p>
+            Atendimento a usuários,
+            instalação de softwares,
+            configuração de sistemas
+            e resolução de problemas técnicos.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Montagem e Manutenção</h3>
+
+          <p>
+            Montagem de computadores,
+            manutenção preventiva e corretiva,
+            limpeza técnica e troca de componentes.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Programação Web</h3>
+
+          <p>
+            Desenvolvimento de sites responsivos
+            utilizando HTML, CSS e JavaScript.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Projetos Educacionais</h3>
+
+          <p>
+            Criação de conteúdos educacionais,
+            aulas dinâmicas e projetos tecnológicos.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- HABILIDADES -->
+
+  <section id="habilidades">
+
+    <div class="container">
+
+      <h2 class="title">Habilidades</h2>
+
+      <div class="skills">
+
+        <div class="skill">
+          <h4>HTML & CSS</h4>
+
+          <div class="bar">
+            <div class="progress" style="width:90%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <h4>JavaScript</h4>
+
+          <div class="bar">
+            <div class="progress" style="width:75%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <h4>Python</h4>
+
+          <div class="bar">
+            <div class="progress" style="width:80%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <h4>Redes & Suporte</h4>
+
+          <div class="bar">
+            <div class="progress" style="width:85%"></div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTATO -->
+
+  <section id="contato">
+
+    <div class="container contact">
+
+      <h2 class="title">Contato</h2>
+
+      <p>Email: seuemail@email.com</p>
+
+      <p>LinkedIn: linkedin.com/in/seuperfil</p>
+
+      <p>GitHub: github.com/seuusuario</p>
+
+      <br>
+
+      <a href="#" class="btn">
+        Baixar Currículo
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- RODAPÉ -->
+
+  <footer>
+    © 2026 - Helvio Fidelis Lopes Pequeno Junior
+  </footer>
+
+</body>
+</html>
