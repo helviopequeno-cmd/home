@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CIÊNCIA E TECNOLOGIA| Portal Científico Educacional</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --azul:#0b1f3a;
+    --azul-claro:#1565c0;
+    --cyan:#00d4ff;
+    --laranja:#ff9800;
+    --verde:#00c853;
+    --branco:#ffffff;
+    --cinza:#eef3f8;
+    --texto:#d9e3f0;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--azul);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* ====================== FUNDO ANIMADO ====================== */
+
+body::before{
+    content:'';
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:
+    radial-gradient(circle at top left, rgba(0,212,255,0.15), transparent 25%),
+    radial-gradient(circle at bottom right, rgba(21,101,192,0.25), transparent 30%);
+    z-index:-1;
+}
+
+/* ====================== HEADER ====================== */
+
+header{
+    width:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    background:rgba(4,15,30,0.85);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(255,255,255,0.1);
+    z-index:999;
+}
+
+.navbar{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+/* ====================== LOGO ====================== */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-icon{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#1565c0,#00d4ff,#ff9800);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:32px;
+    font-weight:bold;
+    box-shadow:0 0 20px rgba(0,212,255,0.4);
+}
+
+.logo-text h1{
+    font-size:30px;
+    color:white;
+}
+
+.logo-text p{
+    font-size:13px;
+    color:#9fb4cc;
+    letter-spacing:2px;
+}
+
+/* ====================== MENU ====================== */
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+    position:relative;
+}
+
+nav ul li a::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    width:0;
+    height:2px;
+    background:var(--cyan);
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:var(--cyan);
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+/* ====================== HERO ====================== */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:140px 8% 60px;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    flex:1;
+    min-width:320px;
+}
+
+.hero-text h2{
+    font-size:70px;
+    line-height:1.1;
+    margin-bottom:25px;
+}
+
+.hero-text h2 span{
+    color:var(--cyan);
+}
+
+.hero-text p{
+    color:#bfd0e3;
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:16px 32px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.4s;
+}
+
+.btn-primary{
+    background:linear-gradient(90deg,#1565c0,#00d4ff);
+    color:white;
+    box-shadow:0 0 20px rgba(0,212,255,0.3);
+}
+
+.btn-primary:hover{
+    transform:translateY(-5px);
+}
+
+.btn-outline{
+    border:2px solid var(--cyan);
+    color:var(--cyan);
+}
+
+.btn-outline:hover{
+    background:var(--cyan);
+    color:black;
+}
+
+/* ====================== HERO IMAGE ====================== */
+
+.hero-image{
+    flex:1;
+    min-width:320px;
+    text-align:center;
+}
+
+.hero-image img{
+    width:100%;
+    max-width:650px;
+    border-radius:25px;
+    box-shadow:0 0 40px rgba(0,212,255,0.2);
+}
+
+/* ====================== SECTION ====================== */
+
+section{
+    padding:100px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.section-title h3{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.section-title p{
+    color:#b9c7d6;
+    font-size:18px;
+}
+
+/* ====================== CARDS ====================== */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:35px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    overflow:hidden;
+    transition:0.5s;
+}
+
+.card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 0 30px rgba(0,212,255,0.2);
+}
+
+.card img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:30px;
+}
+
+.card-content h4{
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.card-content ul{
+    line-height:2;
+    margin-left:20px;
+    color:#c6d3df;
+    margin-bottom:25px;
+}
+
+.card-content a{
+    display:inline-block;
+    padding:14px 24px;
+    background:linear-gradient(90deg,#1565c0,#00d4ff);
+    border-radius:10px;
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+}
+
+/* ====================== PROFESSOR ====================== */
+
+.professor{
+    display:flex;
+    gap:60px;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.professor img{
+    width:380px;
+    border-radius:25px;
+    box-shadow:0 0 30px rgba(0,212,255,0.25);
+}
+
+.professor-text{
+    flex:1;
+}
+
+.professor-text h3{
+    font-size:42px;
+    margin-bottom:25px;
+}
+
+.professor-text p{
+    color:#c6d3df;
+    line-height:2;
+    font-size:18px;
+}
+
+/* ====================== UPLOAD ====================== */
+
+.upload{
+    background:rgba(255,255,255,0.05);
+    padding:60px;
+    border-radius:30px;
+    text-align:center;
+    border:2px dashed rgba(0,212,255,0.4);
+}
+
+.upload h3{
+    font-size:36px;
+    margin-bottom:20px;
+}
+
+.upload p{
+    color:#b7c7d8;
+    margin-bottom:30px;
+}
+
+.upload input{
+    padding:18px;
+    width:100%;
+    background:rgba(255,255,255,0.08);
+    border:none;
+    border-radius:15px;
+    color:white;
+}
+
+/* ====================== FOOTER ====================== */
+
+footer{
+    padding:60px 8%;
+    background:#06111f;
+    text-align:center;
+}
+
+footer h2{
+    margin-bottom:20px;
+    font-size:36px;
+}
+
+footer p{
+    color:#98abc0;
+    line-height:2;
+}
+
+/* ====================== RESPONSIVO ====================== */
+
+@media(max-width:1000px){
+
+    .hero{
+        text-align:center;
+    }
+
+    .hero-text h2{
+        font-size:52px;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+    }
+
+    .professor{
+        justify-content:center;
+        text-align:center;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:20px;
+    }
+
+    .hero-text h2{
+        font-size:42px;
+    }
+
+    .section-title h3{
+        font-size:36px;
+    }
+
+    .upload{
+        padding:35px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ====================== HEADER ====================== -->
+
+<header>
+
+<div class="navbar">
+
+<div class="logo">
+
+<div class="logo-icon">
+π
+</div>
+
+<div class="logo-text">
+<h1>CIÊNCIA E TECNOLOGIA</h1>
+<p>MATEMÁTICA • FÍSICA • TECNOLOGIA</p>
+</div>
+
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="#">Início</a></li>
+<li><a href="#sobre">Professor</a></li>
+<li><a href="#disciplinas">Disciplinas</a></li>
+<li><a href="#arquivos">Arquivos</a></li>
+<li><a href="#contato">Contato</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+<!-- ====================== HERO ====================== -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h2>
+Transformando
+<span>Ciência</span>
+em Conhecimento
+</h2>
+
+<p>
+
+Portal educacional profissional desenvolvido para demonstrar
+habilidades científicas, tecnológicas e pedagógicas através de
+conteúdos modernos de Matemática, Física e Tecnologia.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#disciplinas" class="btn btn-primary">
+Explorar Conteúdos
+</a>
+
+<a href="#sobre" class="btn btn-outline">
+Sobre o Professor
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img src="#">
+
+</div>
+
+</section>
+
+<!-- ====================== DISCIPLINAS ====================== -->
+
+<section id="disciplinas">
+
+<div class="section-title">
+
+<h3>Áreas de Especialização</h3>
+
+<p>
+Conteúdos científicos modernos para Fundamental e Ensino Médio.
+</p>
+
+</div>
+
+<div class="cards">
+
+<!-- CARD 1 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?q=80&w=1200">
+
+<div class="card-content">
+
+<h4>Matemática</h4>
+
+<ul>
+
+<li>Múltiplos e divisores</li>
+<li>Números primos</li>
+<li>MDC e MMC</li>
+<li>Geometria</li>
+<li>ENEM e vestibulares</li>
+
+</ul>
+
+<a href="#">Ver Conteúdo</a>
+
+</div>
+
+</div>
+
+<!-- CARD 2 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1507413245164-6160d8298b31?q=80&w=1200">
+
+<div class="card-content">
+
+<h4>Física</h4>
+
+<ul>
+
+<li>Velocidade média</li>
+<li>Movimento uniforme</li>
+<li>Leis de Newton</li>
+<li>Eletricidade</li>
+<li>Termologia</li>
+
+</ul>
+
+<a href="#">Ver Conteúdo</a>
+
+</div>
+
+</div>
+
+<!-- CARD 3 -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200">
+
+<div class="card-content">
+
+<h4>Tecnologia</h4>
+
+<ul>
+
+<li>Cabeamento estruturado</li>
+<li>Montagem de micros</li>
+<li>Redes</li>
+<li>Hardware</li>
+<li>Programação</li>
+
+</ul>
+
+<a href="#">Ver Conteúdo</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ====================== PROFESSOR ====================== -->
+
+<section id="sobre">
+
+<div class="professor">
+
+<img src="#">
+
+<div class="professor-text">
+
+<h3>Professor Especialista</h3>
+
+<p>
+
+Especialista em Matemática, Física e Tecnologia com experiência
+em sala de aula para alunos do Fundamental I ao Ensino Médio.
+
+O portal EDUCIÊNCIA foi criado para unir ciência, tecnologia e
+educação em um ambiente moderno, profissional e acessível,
+permitindo aos alunos desenvolverem habilidades científicas
+e tecnológicas de forma prática.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ====================== UPLOAD ====================== -->
+
+<section id="arquivos">
+
+<div class="section-title">
+
+<h3>Biblioteca Digital</h3>
+
+<p>
+Faça upload de apostilas, provas, PDFs e materiais científicos.
+</p>
+
+</div>
+
+<div class="upload">
+
+<h3>Enviar Arquivos</h3>
+
+<p>
+PDF • DOCX • PPT • Exercícios • Apostilas • Slides
+</p>
+
+<input type="file" multiple>
+
+</div>
+
+</section>
+
+<!-- ====================== FOOTER ====================== -->
+
+<footer id="contato">
+
+<h2>CIÊNCIA E TECNOLOGIA</h2>
+
+<p>
+Portal Científico Educacional
+</p>
+
+<p>
+Matemática • Física • Tecnologia
+</p>
+
+<p>
+© 2026 - Todos os direitos reservados
+</p>
+
+</footer>
+
+</body>
+</html>
